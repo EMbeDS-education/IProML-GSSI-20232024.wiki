@@ -1,7 +1,9 @@
 This page explains how to install Python and the JupyterLab editor on your machine.
-You have two options:
-1. install a standalone desktop application for JupyterLab that already includes a Python environment:
-2. manually install Python and Jupyterlab. 
+You have three options:
+
+0. Do not install anything. Use Google colab
+1. Install a standalone desktop application for JupyterLab that already includes a Python environment:
+2. Manually install Python and Jupyterlab. 
 
 ## Do not install anything, use Google Colab (Option 0)
 > You don't need any installation if you only use Colab<br/>
@@ -14,6 +16,8 @@ You have two options:
 2. Download the version for your machine
 3. Install the downloaded package
 4. JupyterLab Desktop can be launched from the GUI of your operating system by clicking the application's icon, or by double clicking on a .ipynb file!
+5. JupyterLab Desktop shall come with its own builtin installation of python. 
+   - In case of problems, it is likely that the builtin python installation has to be explicitly installed from the configuration options of the app
 
 
 ## Install Python (Option 2.1)
