@@ -30,9 +30,9 @@ The course introduces students to data processing and Machine learning in Python
 **Part 1: _We first build our toolset_**
 - Advanced Libraries for data manipulation/visualization
   - When
-    - Class 1 09/04/2024, 10:00-12:00
-    - Class 2 10/04/2024, 10:00-12:00
-    - Class 3 11/04/2024, 10:00-12:00
+    - Class 1 11/04/2024, 10:00-12:00
+    - Class 2 12/04/2024, 10:00-12:00
+    - Class 3 15/04/2024, 15:00-17:00
   - Topics
     - JupyterLab/Google-Colab, Python, NumPy, Pandas
     - All presented with concrete simple applications on real datasets (e.g. official Italian COVID'19 data by Protezione Civile, Yahoo! Finance stock prices, text from online news...)
@@ -40,9 +40,9 @@ The course introduces students to data processing and Machine learning in Python
 **Part 2: _We complete and apply our toolset on a case study_** 
 - [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) 
   - When
-    - 12/04/2024, 10:00-12:00
-    - 15/04/2024, 15:00-17:00
     - 16/04/2024, 15:00-17:00
+    - 17/04/2024, 15:00-17:00
+    - 18/04/2024, 15:00-17:00
   - Topics   
 	- Scikit-Learn, Seaborn
 	- Exploratory Data Analysis (data pre-processing, outliers detection, ...)
@@ -54,7 +54,7 @@ The course introduces students to data processing and Machine learning in Python
 **Closing lecture** 
 - Advanced research-oriented topics: Process-oriented data science with [Process Mining](https://pm4py.fit.fraunhofer.de/)
   - When
-    - 17/04/2024, 15:00-17:00
+    - 19/04/2024, 15:00-17:00
   - Topics
     - Tutorial of [Disco Fluxicon](https://fluxicon.com/disco/)
     - Tutorial of [PM4Py](https://pm4py.fit.fraunhofer.de/)
