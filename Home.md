@@ -17,7 +17,7 @@ Use the right-sidebar to
  
 **Language**: English
 
-**Duration**: 14h, two weeks [TDB] April 2024 - Calendar/schedule to be decided
+**Duration**: 14h, two weeks April 2024 - Calendar/schedule to be decided
 
 ### Brief course description
 The course introduces students to data processing and Machine learning in Python. 
