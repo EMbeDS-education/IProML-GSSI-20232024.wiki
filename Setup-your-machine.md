@@ -10,17 +10,16 @@ You have three options:
 > Used Jupyter notebooks will be made available with suitable links 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
-## Install Visual Studio Code
+## Install Visual Studio Code (Option 1)
 1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
-   1. Click on Extensions (the for squares in the picture below)
-   1. Write `@recommended:languages` (with no spaces before and after). You should get this > ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
+   1. Click on Extensions (the for squares in the picture), write `@recommended:languages` (with no spaces before and after) ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
    1. Install both Python and Jupyter
    1. You should now be good to go
 
 
-## Install JupyterLab Desktop (Option 1)
+## Install JupyterLab Desktop (Option 2)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
 2. Download the version for your machine
 3. Install the downloaded package
@@ -29,7 +28,7 @@ You have three options:
    - In case of problems, it is likely that the builtin python installation has to be explicitly installed from the configuration options of the app
 
 
-## Install Python (Option 2.1)
+## Install Python (Option 3.1)
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3910/)
 2. Download the version 3.9.10 of Python for your machine
 3. Install the downloaded package
@@ -43,7 +42,7 @@ You have three options:
    4. Restart your machine
 
 
-## Install JupyterLab (Option 2.2)
+## Install JupyterLab (Option 3.2)
 1. Open a terminal/command prompt 
 2. Install jupyter typing `python3 -m pip install jupyterlab`
    * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
