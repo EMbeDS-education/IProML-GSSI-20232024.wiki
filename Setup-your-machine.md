@@ -10,6 +10,15 @@ You have three options:
 > Used Jupyter notebooks will be made available with suitable links 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
+## Install Visual Studio Code
+1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
+1. Download and install the right distribution
+1. Open Visual Studio Code, 
+   1. Click on Extensions
+   1. Write `@recommended:languages` (with no spaces before and after). You should get this > ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
+   1. Install both Python and Jupyter
+   1. You should now be good to go
+
 
 ## Install JupyterLab Desktop (Option 1)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
