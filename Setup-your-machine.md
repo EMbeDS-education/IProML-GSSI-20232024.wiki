@@ -14,7 +14,7 @@ You have three options:
 1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
-   1. Click on Extensions
+   1. Click on Extensions (the for squares in the picture below)
    1. Write `@recommended:languages` (with no spaces before and after). You should get this > ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
    1. Install both Python and Jupyter
    1. You should now be good to go
