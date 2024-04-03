@@ -72,7 +72,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 - It might happen that the spell-checker does not get correctly installed. 
 - Please click on the 'puzzle' icon shown below, enable extensions if asked, and search and the jupyter_lab_spellchecker plugin shown in the picture
 
-> ![Install the spell-checker](https://github.com/EMbeDS-education/[IProML-GSSI-20232024](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/jupyterlab_spell_checker.png)
+> ![Install the spell-checker](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/jupyterlab_spell_checker.png)
 
 ## Test your system
 1. Open a terminal/command prompt
