@@ -2,7 +2,7 @@
 ## Part 0
 - [Course description](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part0_Course_Introduction.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part0_Course_Introduction.ipynb)
-- [kahoot](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProML@GSSI Class 0_ Introductory quiz.xlsx)
+- [kahoot](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProML@GSSI_Class 0_IntroductoryQuiz.xlsx)
 
 ## Part 1
 - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part1_NumPy_Pandas.ipynb)
