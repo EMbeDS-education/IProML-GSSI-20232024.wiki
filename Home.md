@@ -40,8 +40,8 @@ The course introduces students to data processing and Machine learning in Python
 **Part 2: _We complete and apply our toolset on a case study_** 
 - [Breast Cancer Wisconsin (Diagnostic) Data Set](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic)) 
   - When
+    - 09/04/2024, 16:00-18:00
     - 10/04/2024, 14:00-16:00
-    - 10/04/2024, 16:00-18:00
     - 11/04/2024, 14:00-16:00
   - Topics   
 	- Scikit-Learn, Seaborn
