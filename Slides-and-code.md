@@ -13,6 +13,7 @@
 - [Examples of Exploratory Data Analysis tasks on the Titanic dataset](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part1_Titanic_EDA.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part1_Titanic_EDA.ipynb)
 
+- [kahoot pandas](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProML@GSSI_Class2_3_Pandas.xlsx)
 
 ## Part 2
 - [BreastCancer 1: Preprocessing and EDA](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_04BreastCancer_Preprocessing.ipynb)
