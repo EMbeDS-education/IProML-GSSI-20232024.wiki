@@ -13,8 +13,6 @@
 - [Examples of Exploratory Data Analysis tasks on the Titanic dataset](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part1_Titanic_EDA.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part1_Titanic_EDA.ipynb)
 
-- [kahoot pandas](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProML@GSSI_Class2_3_Pandas.xlsx)
-
 ## Part 2
 - [BreastCancer 1: Preprocessing and EDA](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_04BreastCancer_Preprocessing.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_04BreastCancer_Preprocessing.ipynb)
@@ -23,10 +21,12 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_05BreastCancer_Unsupervised.ipynb)
   - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/assignments/05PCA_TSNE_KMeans_Images_Assignments.ipynb)
 
-
 - [BreastCancer 3: Supervised ML](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_06BreastCancer_Supervised.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IProML-GSSI-20232024/blob/main/jupyter/jupyterNotebooks/Part2_06BreastCancer_Supervised.ipynb)
 
+- [kahoot Data preprocessing EDA](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProMLClass4_DataPreprocessingEDA.xlsx)
+- [kahoot Unsupervised](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProMLUnsupervised.xlsx)
+- [kahoot Supervised](https://github.com/EMbeDS-education/IProML-GSSI-20232024/blob/main/kahoot/IProMLSupervised.xlsx)
 
 ## Part 3
 * Process-oriented Data Science: Process mining
